@@ -1,0 +1,37 @@
+# queries.yaml — opensource-radar 的搜索清单
+#
+# 三组，每组 3-4 条 GitHub Search API 查询。
+# q 是直接传给 https://api.github.com/search/repositories 的 q 参数，
+# intent 写清这条是想捞什么，方便以后改。
+# 注意：GitHub Search API 无 key 每小时 60 次，有 key 30 次/分钟，
+# 所以查询要少而精，不要一次加太多。
+
+ai_tools:
+  - q: "agent skill stars:>500"
+    intent: "给 AI coding agent 用的 skill 集合和框架"
+  - q: "mcp server stars:>500"
+    intent: "MCP 服务器和 MCP 工具集"
+  - q: "AI agent stars:>1000"
+    intent: "开源 AI agent / 多 agent 框架"
+  - q: "awesome llm apps stars:>1000"
+    intent: "LLM 应用和 agent 合集清单"
+
+muse_grok:
+  - q: "muse skill stars:>50"
+    intent: "给 Muse（muse.ai）写的专属技能"
+  - q: "grok skill stars:>20"
+    intent: "和 Grok 相关的 skill / 工具"
+  - q: "grok-build OR muse-grok stars:>20"
+    intent: "Grok Build、Muse 调 Grok 搜索这类打通工具"
+  - q: "muse-grok-x-search OR grok x search"
+    intent: "在 Muse 里搜 X 热点的具体实现（种子项目 kgmkm/muse-grok-x-search）"
+
+trading:
+  - q: "trading bot stars:>1000"
+    intent: "开源交易机器人，老牌和新项目都看"
+  - q: "crypto trading bot stars:>500"
+    intent: "币圈交易机器人，含币安相关"
+  - q: "quant backtest stars:>500"
+    intent: "量化回测框架和策略库"
+  - q: "binance trading stars:>100"
+    intent: "接币安 API 的交易工具"
